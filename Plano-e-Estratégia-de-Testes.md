@@ -18,8 +18,10 @@ _Critérios de Aceitação:_
 
 - Ao salvar, os dados devem ser mantidos em memória (sem banco de dados).
 
-ID	Descrição	                                                                                                                          Esforço 8
+ID	Descrição	                                                                                                                         Esforço
+
 US01    Como usuário, quero cadastrar um veículo informando placa, modelo, marca e ano de fabricação para manter um registro organizado dos meus veículos
+
 ### US02 – Validação de placa
 
 Como usuário, quero ser alertado caso a placa informada já esteja cadastrada para evitar registros duplicados.
