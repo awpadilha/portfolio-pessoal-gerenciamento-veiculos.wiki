@@ -1,20 +1,20 @@
-US01 – Cadastro de veículo
+## US01 – Cadastro de veículo
 
-Caso de Teste CT01 – Cadastro de novo veículo
+## Caso de Teste CT01 – Cadastro de novo veículo
 
 Pré-condição: Sistema carregado, sem o veículo de teste na memória.
 
-Passos:
+**Passos:**
 
-Preencher Placa, Modelo, Marca e Ano de Fabricação.
+- Preencher Placa, Modelo, Marca e Ano de Fabricação.
 
-Clicar em Salvar.
+- Clicar em Salvar.
 
-Resultado Esperado:
+**Resultado Esperado:**
 
-Veículo é salvo na memória.
+- Veículo é salvo na memória.
 
-Aparece na lista de veículos cadastrados.
+- Aparece na lista de veículos cadastrados.
 
 US02 – Validação de placa
 
