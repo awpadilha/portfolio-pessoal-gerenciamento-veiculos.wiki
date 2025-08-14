@@ -10,13 +10,13 @@ Definir aqui.
 
 ### US01 – Cadastro de veículo
 
-Como usuário, quero cadastrar um veículo informando placa, modelo, marca e ano de fabricação para manter um registro organizado dos meus veículos.
+- Como usuário, quero cadastrar um veículo informando placa, modelo, marca e ano de fabricação para manter um registro organizado dos meus veículos.
 
-Critérios de Aceitação:
+_Critérios de Aceitação:_
 
-O sistema deve permitir informar placa, modelo, marca e ano de fabricação.
+- O sistema deve permitir informar placa, modelo, marca e ano de fabricação.
 
-Ao salvar, os dados devem ser mantidos em memória (sem banco de dados).
+- Ao salvar, os dados devem ser mantidos em memória (sem banco de dados).
 
 ### US02 – Validação de placa
 
