@@ -1,1 +1,3 @@
-Bem-vindo à wiki do projeto Cadastro de Veículos. Aqui você encontra visão geral, como executar, critérios de aceitação e diretrizes de desenvolvimento da aplicação.
+Bem-vindo à wiki do projeto Sistema de Cadastro de Veículos. 
+
+Aqui você encontra visão geral, como executar, critérios de aceitação e diretrizes de desenvolvimento da aplicação.
