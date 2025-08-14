@@ -1,5 +1,3 @@
-## US01 – Cadastro de veículo
-
 ## Caso de Teste CT01 – Cadastro de novo veículo
 
 Pré-condição: Sistema carregado, sem o veículo de teste na memória.
