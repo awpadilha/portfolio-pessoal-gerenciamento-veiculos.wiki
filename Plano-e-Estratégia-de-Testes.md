@@ -8,85 +8,116 @@ Definir aqui.
 
 ## 2. User Stories e Estimativa de Esforço em Testes
 
-### US01 – Cadastro de veículo
+**ID:** US01 – Cadastro de veículo
 
-- Como usuário, quero cadastrar um veículo informando placa, modelo, marca e ano de fabricação para manter um registro organizado dos meus veículos |  8
+**Condição:** Como usuário, quero cadastrar um veículo informando placa, modelo, marca e ano de fabricação para manter um registro organizado dos meus veículos
 
-_Critérios de Aceitação:_
+**Esforço**: 6
 
-- O sistema deve permitir informar placa, modelo, marca e ano de fabricação.
+---
 
-- Ao salvar, os dados devem ser mantidos em memória (sem banco de dados).
+**ID:** US02 – Validação de placa
 
-### US02 – Validação de placa
+**Condição:** Como usuário, quero ser alertado caso a placa informada já esteja cadastrada para evitar registros duplicados.
 
-- Como usuário, quero ser alertado caso a placa informada já esteja cadastrada para evitar registros duplicados.
+**Esforço**: 7
 
-_Critérios de Aceitação:_
+---
 
-- Antes de salvar, o sistema verifica se a placa já existe.
+**ID:** US03 – Edição de veículo
 
-- Caso exista, exibir mensagem de erro e não salvar o novo registro.
+**Condição:** Como usuário, quero editar as informações de um veículo já cadastrado para corrigir erros ou atualizar dados.
 
-### US03 – Edição de veículo
+**Esforço**: 7
 
-- Como usuário, quero editar as informações de um veículo já cadastrado para corrigir erros ou atualizar dados.
+---
 
-_Critérios de Aceitação:_
+**ID:** US04 – Exclusão de veículo
 
-- Permitir alterar modelo, marca e ano de fabricação.
+**Condição:** Como usuário, quero excluir um veículo do cadastro para remover registros que não são mais necessários.
 
-- Placa não deve ser alterada (ou se alterada, aplicar validação de duplicidade).
+**Esforço**: 5
 
-### US04 – Exclusão de veículo
+---
 
-- Como usuário, quero excluir um veículo do cadastro para remover registros que não são mais necessários.
+**ID:** US05 – Consulta de veículo
 
-_Critérios de Aceitação:_
+**Condição:** Como usuário, quero pesquisar veículos cadastrados por placa, modelo ou marca para encontrar rapidamente o registro desejado.
 
-- O sistema deve solicitar confirmação antes da exclusão.
+**Esforço**: 7
 
-- Após excluir, a lista de veículos deve ser atualizada automaticamente.
+---
 
-### US05 – Consulta de veículo
+**ID:** US06 – Listagem de veículos
 
-- Como usuário, quero pesquisar veículos cadastrados por placa, modelo ou marca para encontrar rapidamente o registro desejado.
+**Condição:** Como usuário, quero visualizar uma lista com todos os veículos cadastrados para acompanhar e gerenciar o inventário de forma prática.
 
-_Critérios de Aceitação:_
+**Esforço**: 7
 
-- O sistema deve permitir filtrar por placa, modelo ou marca.
 
-- O resultado deve ser exibido na mesma página.
-
-### US06 – Listagem de veículos
-
-- Como usuário, quero visualizar uma lista com todos os veículos cadastrados para acompanhar e gerenciar o inventário de forma prática.
-
-_Critérios de Aceitação:_
-
-- A listagem deve ser atualizada automaticamente após inclusões, edições ou exclusões.
-
-- Deve mostrar placa, modelo, marca e ano de fabricação.
 	
 ## 3. Condições de Teste e Camadas
 
-Definir aqui.
+**ID:** US01 – Cadastro de veículo
 
-Código da US: Descrição da US
+**Condição:** Cadastrar um veículo informando placa, modelo, marca e ano de fabricação para manter um registro organizado dos meus veículos
 
-ID	Condição	Resultado Esperado	Camada
+**Resultado Esperado:** O sistema deve permitir informar placa, modelo, marca e ano de fabricação. Ao salvar, os dados devem ser mantidos em memória (sem banco de dados).
+
+**Camada**: Web
+
+---
+
+**ID:** US02 – Validação de placa
+
+**Condição:** Ser alertado caso a placa informada já esteja cadastrada para evitar registros duplicados.
+
+**Resultado Esperado:** Antes de salvar, o sistema verifica se a placa já existe. Caso exista, exibir mensagem de erro e não salvar o novo registro.
+
+**Camada**: Web
+
+---
+
+**ID:** US03 – Edição de veículo
+
+**Condição:** Editar as informações de um veículo já cadastrado para corrigir erros ou atualizar dados.
+
+**Resultado Esperado:** Permitir alterar modelo, marca e ano de fabricação. Placa não deve ser alterada (ou se alterada, aplicar validação de duplicidade).
+
+**Camada**: Web
+
+---
+
+**ID:** US04 – Exclusão de veículo
+
+**Condição:** Excluir um veículo do cadastro para remover registros que não são mais necessários.
+
+**Resultado Esperado:** O sistema deve solicitar confirmação antes da exclusão. Após excluir, a lista de veículos deve ser atualizada automaticamente.
+
+**Camada**: Web
+
+---
+
+**ID:** US05 – Consulta de veículo
+
+**Condição:** Pesquisar veículos cadastrados por placa, modelo ou marca para encontrar rapidamente o registro desejado.
+
+**Resultado Esperado:** O sistema deve permitir filtrar por placa, modelo ou marca. O resultado deve ser exibido na mesma página.
+
+**Camada**: Web
+
+---
+
+**ID:** US06 – Listagem de veículos
+
+**Condição:** Visualizar uma lista com todos os veículos cadastrados para acompanhar e gerenciar o inventário de forma prática.
+
+**Resultado Esperado:** A listagem deve ser atualizada automaticamente após inclusões, edições ou exclusões. Deve mostrar placa, modelo, marca e ano de fabricação.
+
+**Camada**: Web
+
+---
 			
-
-Código da US: Descrição da US
-
-ID	Condição	Resultado Esperado	Camada
-			
-
-Código da US: Descrição da US
-
-ID	Condição	Resultado Esperado	Camada
-			
-
 ## 4. Missões de Teste Exploratório
 
 Definir aqui.
