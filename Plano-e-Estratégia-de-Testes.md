@@ -20,57 +20,54 @@ _Critérios de Aceitação:_
 
 ### US02 – Validação de placa
 
-Como usuário, quero ser alertado caso a placa informada já esteja cadastrada para evitar registros duplicados.
+- Como usuário, quero ser alertado caso a placa informada já esteja cadastrada para evitar registros duplicados.
 
-Critérios de Aceitação:
+_Critérios de Aceitação:_
 
-Antes de salvar, o sistema verifica se a placa já existe.
+- Antes de salvar, o sistema verifica se a placa já existe.
 
-Caso exista, exibir mensagem de erro e não salvar o novo registro.
+- Caso exista, exibir mensagem de erro e não salvar o novo registro.
 
 ### US03 – Edição de veículo
 
-Como usuário, quero editar as informações de um veículo já cadastrado para corrigir erros ou atualizar dados.
+- Como usuário, quero editar as informações de um veículo já cadastrado para corrigir erros ou atualizar dados.
 
-Critérios de Aceitação:
+_Critérios de Aceitação:_
 
-Permitir alterar modelo, marca e ano de fabricação.
+- Permitir alterar modelo, marca e ano de fabricação.
 
-Placa não deve ser alterada (ou se alterada, aplicar validação de duplicidade).
+- Placa não deve ser alterada (ou se alterada, aplicar validação de duplicidade).
 
 ### US04 – Exclusão de veículo
 
-Como usuário, quero excluir um veículo do cadastro para remover registros que não são mais necessários.
+- Como usuário, quero excluir um veículo do cadastro para remover registros que não são mais necessários.
 
-Critérios de Aceitação:
+_Critérios de Aceitação:_
 
-O sistema deve solicitar confirmação antes da exclusão.
+- O sistema deve solicitar confirmação antes da exclusão.
 
-Após excluir, a lista de veículos deve ser atualizada automaticamente.
+- Após excluir, a lista de veículos deve ser atualizada automaticamente.
 
 ### US05 – Consulta de veículo
 
-Como usuário, quero pesquisar veículos cadastrados por placa, modelo ou marca para encontrar rapidamente o registro desejado.
+- Como usuário, quero pesquisar veículos cadastrados por placa, modelo ou marca para encontrar rapidamente o registro desejado.
 
-Critérios de Aceitação:
+_Critérios de Aceitação:_
 
-O sistema deve permitir filtrar por placa, modelo ou marca.
+- O sistema deve permitir filtrar por placa, modelo ou marca.
 
-O resultado deve ser exibido na mesma página.
+- O resultado deve ser exibido na mesma página.
 
 ### US06 – Listagem de veículos
 
-Como usuário, quero visualizar uma lista com todos os veículos cadastrados para acompanhar e gerenciar o inventário de forma prática.
+- Como usuário, quero visualizar uma lista com todos os veículos cadastrados para acompanhar e gerenciar o inventário de forma prática.
 
-Critérios de Aceitação:
+_Critérios de Aceitação:_
 
-A listagem deve ser atualizada automaticamente após inclusões, edições ou exclusões.
+- A listagem deve ser atualizada automaticamente após inclusões, edições ou exclusões.
 
-Deve mostrar placa, modelo, marca e ano de fabricação.
-
-Código	Descrição	Esforço
-		
-
+- Deve mostrar placa, modelo, marca e ano de fabricação.
+	
 ## 3. Condições de Teste e Camadas
 
 Definir aqui.
