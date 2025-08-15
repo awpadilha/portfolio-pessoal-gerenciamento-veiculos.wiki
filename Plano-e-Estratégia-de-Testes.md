@@ -120,14 +120,19 @@ Definir aqui.
 			
 ## 4. Missões de Teste Exploratório
 
-Definir aqui.
+    • Criação de novo cadastro incluindo formatos inválidos e caracteres especiais
+    • Tentar cadastrar placas duplicadas, modelos
+    • Realizar alteração nos cadastros para verificar se a mesma ocorre
 
-    • Missão 1 aqui
+
+    
+
+
 
 ## 5. Testes Não-Funcionais
 
 Definir aqui.
-
+'
 Tipo	Teste	Resultado Esperado
 		
 
