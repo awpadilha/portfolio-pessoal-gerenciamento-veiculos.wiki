@@ -120,23 +120,21 @@ Definir aqui.
 			
 ## 4. Missões de Teste Exploratório
 
+    • Acessar a página de login e entrar com credenciais válidas.
+    • Acessar a página de login e entrar com credenciais inválidas.
+    • Testar campo de usuário vazio e campo de senha vazio.
+    • Testar login com caracteres especiais e muito longos.
     • Criação de novo cadastro incluindo formatos inválidos e caracteres especiais
-    • Tentar cadastrar placas duplicadas, modelos
-    • Realizar alteração nos cadastros para verificar se a mesma ocorre
-
-
-    
-
-
-
+    • Cadastrar placas duplicadas com mais letras que o normal
+    • Cadastrar placas duplicadas com mais números que o normal
+    • Tentar sair da tela principal durante o cadastro de um veículo
+  
 ## 5. Testes Não-Funcionais
 
 Definir aqui.
 '
 Tipo	Teste	Resultado Esperado
 		
-
-
 ## 6. Automação de Testes
 
 Definir aqui.
@@ -146,10 +144,25 @@ ID	Condição	Resultado Esperado	Camada
 
 ## 7. Mapeamento dos Dados de Teste
 
-Definir aqui.
+**Dado:** usuário teste@teste.com | senha: 123456
 
-Dado	Tipo	Responsável	Status
-			
+**Tipo:** Login válido
+
+**Responsável:** Analista de teste
+
+**Status:** Disponível
+
+---
+
+**Dado:** usuário naoteste@teste.com | senha: 123456
+
+**Tipo:** Login inválido
+
+**Responsável:** Analista de teste
+
+**Status:** Indisponível	
+
+---	
 
 ## 8. Defeitos Conhecidos
 
