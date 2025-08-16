@@ -1,3 +1,5 @@
 Bem-vindo à wiki do projeto Sistema de Cadastro de Veículos. 
 
-Aqui você encontra visão geral, como executar, critérios de aceitação e diretrizes de desenvolvimento da aplicação.
+Este sistema é meu Projeto de Portfólio Pessoal para a Mentoria de Testes de Software 2.0.
+
+Aqui você encontra visão geral, como executar, critérios de aceitação e diretrizes de desenvolvimento da aplicação e os testes executados.
