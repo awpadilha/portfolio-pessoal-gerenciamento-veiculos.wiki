@@ -43,7 +43,7 @@ Missão 1
 
 *Com* a Heurísticas Gerais com CRUD  
 
-*Para* garantir que operações de criar, ler, atualizar e deletar mantêm a integridade dos dados.
+*Para* garantir que operações de criar, ler, atualizar e deletar mantêm a integridade dos dados
   
 ## 5. Testes Não-Funcionais
 
