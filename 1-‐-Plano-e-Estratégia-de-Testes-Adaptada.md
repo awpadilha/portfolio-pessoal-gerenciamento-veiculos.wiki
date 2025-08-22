@@ -37,14 +37,13 @@ Estimativa: 8h
 			
 ## 4. Missões de Teste Exploratório
 
-    • Acessar a página de login e entrar com credenciais válidas.
-    • Acessar a página de login e entrar com credenciais inválidas.
-    • Testar campo de usuário vazio e campo de senha vazio.
-    • Testar login com caracteres especiais e muito longos.
-    • Criação de novo cadastro incluindo formatos inválidos e caracteres especiais
-    • Cadastrar placas duplicadas com mais letras que o normal
-    • Cadastrar placas duplicadas com mais números que o normal
-    • Tentar sair da tela principal durante o cadastro de um veículo
+Missão 1
+
+*Explore* a funcionalidade de cadastro 
+
+*Com* a Heurísticas Gerais com CRUD  
+
+*Para* garantir que operações de criar, ler, atualizar e deletar mantêm a integridade dos dados.
   
 ## 5. Testes Não-Funcionais
 
