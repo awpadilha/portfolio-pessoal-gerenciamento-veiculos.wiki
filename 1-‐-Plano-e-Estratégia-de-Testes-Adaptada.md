@@ -71,8 +71,8 @@ Serão realizados com K6 e implementados no futuro
 
 | ID     | Defeito | Camada |
 |--------|---------|--------|
-| DF001 | O sistema não Edita as informações de um veículo já cadastrado | Web |
-| DF002 | O Sistema não exclui um veículo do cadastro | Web |
+| DF001 | O sistema não edita as informações de um veículo já cadastrado | Web |
+| DF002 | O sistema não exclui um veículo do cadastro | Web |
 
 		
 
