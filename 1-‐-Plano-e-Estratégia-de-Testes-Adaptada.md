@@ -52,24 +52,28 @@ Serão realizados com K6 e implementados no futuro
 		
 ## 6. Automação de Testes
 
-Definir aqui.
-
-ID	Condição	Resultado Esperado	Camada
-			
+| ID   | Condição | Resultado Esperado | Camada |
+|------|----------|---------------------|--------|
+| CT01 | Realzar login na plataforma com usuário válido e inválido | O sistema deve permitir informar placa, modelo, marca e ano de fabricação. Ao salvar, os dados devem ser mantidos em memória (sem banco de dados). | Web |
+| CT02 | Cadastrar um veículo informando placa, modelo, marca e ano de fabricação | O sistema deve permitir informar placa, modelo, marca e ano de fabricação. Ao salvar, os dados devem ser mantidos em memória (sem banco de dados). | Web |
+| CT03 | Excluir um veículo do cadastro | O sistema deve solicitar confirmação antes da exclusão. Após excluir, a lista de veículos deve ser atualizada automaticamente. | Web |
+| CT04 | Pesquisar veículos cadastrados por placa, modelo ou marca | O sistema deve permitir filtrar por placa, modelo ou marca. O resultado deve ser exibido na mesma página. | Web |			
 
 ## 7. Mapeamento dos Dados de Teste
 
 | Dado | Tipo | Responsável | Status |
 |------|------|-------------|---------|
-| usuário teste@teste.com \| senha: **123456** | Login válido | Analista de teste | Disponível |
-| usuário naoteste@teste.com \| senha: **123456** | Login inválido | Analista de teste | Indisponível |
+| usuário teste@teste.com \| senha: **123456** | Login válido | André Padilha | Disponível |
+| usuário naoteste@teste.com \| senha: **123456** | Login inválido | André Padilha | Indisponível |
 
 
 ## 8. Defeitos Conhecidos
 
-Definir aqui.
+| ID     | Defeito | Camada |
+|--------|---------|--------|
+| DF001 | O sistema não Edita as informações de um veículo já cadastrado | Web |
+| DF002 | O Sistema não exclui um veículo do cadastro | Web |
 
-ID	Defeito	Camada
 		
 
 
