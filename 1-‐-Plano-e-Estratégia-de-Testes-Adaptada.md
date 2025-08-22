@@ -4,7 +4,8 @@ Baseado na ISO-29119-3.
 
 ## 1. Épico e Estimativa Geral de Esforço em Testes
 
-Definir aqui.
+Épico: Gerenciamento de Veículos
+Estimativa: 8h
 
 ## 2. User Stories e Estimativa de Esforço em Testes
 
