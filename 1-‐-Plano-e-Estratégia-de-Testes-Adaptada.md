@@ -58,7 +58,7 @@ Definir aqui.
 	
 ## 3. Condições de Teste e Camadas
 
-**ID:** US01 – Cadastro de veículo
+**ID:** CT01 – Cadastro de veículo
 
 **Condição:** Cadastrar um veículo informando placa, modelo, marca e ano de fabricação para manter um registro organizado dos meus veículos
 
@@ -68,7 +68,7 @@ Definir aqui.
 
 ---
 
-**ID:** US02 – Validação de placa
+**ID:** CT02 – Validação de placa
 
 **Condição:** Ser alertado caso a placa informada já esteja cadastrada para evitar registros duplicados.
 
@@ -78,7 +78,7 @@ Definir aqui.
 
 ---
 
-**ID:** US03 – Edição de veículo
+**ID:** CT03 – Edição de veículo
 
 **Condição:** Editar as informações de um veículo já cadastrado para corrigir erros ou atualizar dados.
 
@@ -88,7 +88,7 @@ Definir aqui.
 
 ---
 
-**ID:** US04 – Exclusão de veículo
+**ID:** CT04 – Exclusão de veículo
 
 **Condição:** Excluir um veículo do cadastro para remover registros que não são mais necessários.
 
@@ -98,7 +98,7 @@ Definir aqui.
 
 ---
 
-**ID:** US05 – Consulta de veículo
+**ID:** CT05 – Consulta de veículo
 
 **Condição:** Pesquisar veículos cadastrados por placa, modelo ou marca para encontrar rapidamente o registro desejado.
 
@@ -108,7 +108,7 @@ Definir aqui.
 
 ---
 
-**ID:** US06 – Listagem de veículos
+**ID:** CT06 – Listagem de veículos
 
 **Condição:** Visualizar uma lista com todos os veículos cadastrados para acompanhar e gerenciar o inventário de forma prática.
 
